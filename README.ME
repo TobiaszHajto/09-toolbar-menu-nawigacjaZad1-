@@ -1,0 +1,10 @@
+
+### 1. Co się stanie po zamianie `app:showAsAction` na `android:showAsAction`?
+
+Atrybut `app:showAsAction` jest przeznaczony dla Toolbar z biblioteki AppCompat. 
+Po zamianie na `android:showAsAction` ustawienie może nie działać poprawnie, np. ikona udostępniania nie pojawi się na pasku tak jak wcześniej.
+
+### 2. Dlaczego używamy `return super.onOptionsItemSelected(item)`, a nie `return false`?
+
+`super.onOptionsItemSelected(item)` przekazuje nieobsłużone kliknięcie do klasy nadrzędnej. 
+Dzięki temu Android może obsłużyć pozostałe akcje, np. strzałkę powrotu. `return false` jedynie informuje, że kliknięcie nie zostało obsłużone.
